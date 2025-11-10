@@ -1,4 +1,4 @@
-package exception;
+package com.example.javaooppractice.exception;
 
 /**
  * 当余额不足时抛出此异常
